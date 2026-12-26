@@ -1,0 +1,94 @@
+DIALPOL  Polarize for The Major BBS v10                   Install Guide v3.0.2
+==============================================================================
+
+Reversi for two callers, or one against the computer, in ANSI.
+Polarize (1997 to 1999) by PSI.  This version by Marc (Dialsoft) and Claude
+(Anthropic AI).
+
+WHAT YOU NEED
+- The Major BBS v10 (default folder C:\BBSV10).
+- Nothing else.  No runtimes, no activation code, no trial period.
+- Callers need ANSI turned on (any ANSI-BBS terminal; RIP terminals too).
+
+UPGRADING
+Do the same as below, over the old version.  Games, ratings and the settings
+made on the setup page are kept.  The installer also carries your CNF changes
+over to the new DIALPOL.MSG, and keeps the old file in DIALPOL\BACKUP.  The
+zip does not: with it, set them again.
+Games and ratings of PSI's Polarize (PSIOT) can't be used; everybody starts
+new.  DIALPOL doesn't touch the files of PSIOT.
+
+OPTION A: INSTALLER (easiest)
+1. Shut the BBS down completely.
+2. Double-click DIALPOL-v3.0.2-Setup.exe.
+   Windows may say "Windows protected your PC" because the file is new
+   and unsigned: click "More info", then "Run anyway".
+3. Check the folder (C:\BBSV10) and click Install.  The installer will
+   not continue while the BBS is running.
+4. Add the game to a menu (see below) and start the BBS.
+
+OPTION B: ZIP
+1. Shut the BBS down completely.
+2. Unzip DIALPOL-v3.0.2.zip into C:\BBSV10, keeping folders.
+3. Add the game to a menu (see below) and start the BBS.
+
+ADD IT TO A MENU
+The BBS only loads a module while a Menu Tree page uses it.  Add a module
+page for "Polarize" (for example under your games menu).  If the offline
+editor doesn't list it, add the page with Menu Magician while the BBS is
+running.  The audit trail shows DIALPOL LOADED at startup.
+
+WHAT GETS INSTALLED
+In C:\BBSV10 (the BBS only looks for modules here):
+    DIALPOL.DLL   the game
+    DIALPOL.MDF   module definition
+    DIALPOL.MSG   options and text (the BBS builds DIALPOL.MCV from it)
+In C:\BBSV10\DIALPOL:
+    DIALPOL.TXT   this guide        DIALPOL.RLN  release notes
+    DIALMRG.EXE   carries your edits of DIALPOL.MSG over on an update
+    DIALUNIN.EXE  uninstaller, DIALINST.LOG what Setup did (installer only)
+Created by the game (in C:\BBSV10\DIALPOL):
+    DIALPOLG.DAT  games             DIALPOLP.DAT players and ratings
+    DIALPOL.CFG   settings          DIALPOL.DAY  day of the last cleanup
+
+FIRST LOOK
+N starts a game that somebody else can join.  C plays the computer.  J joins
+the marked game, Enter looks at it.  H explains everything in four pages.
+
+    Arrows, Enter  play a square    A3     type a square: row A, column 3
+    Tab            next game that waits for you
+    Any text       talk             /name text  whisper
+    ESC            back to the games       X    leave
+
+SYSOP SETTINGS
+On the games screen, holders of the CFGKEY key (default SYSOP) have:
+    S  Setup: keys, days, limits, ratings, computer, notices
+    D  Delete the marked game
+Changes are kept in DIALPOL\DIALPOL.CFG and work at once; nobody has to
+leave the game.  The same settings, with an explanation of each, are in
+DIALPOL.MSG (CNF, "DIALPOL Polarize" pages).  Set "Let the settings page
+override these?" to NO to use only the CNF values.
+
+IF SOMETHING IS WRONG
+- DIALPOL OLD DIALPOL.MSG in the audit trail: a DIALPOL.MSG from another
+  version is in the BBS folder.  Install the one from this release.
+- DIALPOL DAMAGED RECORDS: that many games or players in the data files made
+  no sense and were left out.  The others go on.
+- DIALPOL BAD DATADIR: the data folder in CNF can't be used; the game keeps
+  its data in DIALPOL instead.
+- Polarize isn't in the list of the Menu Tree editor: add the page with Menu
+  Magician while the BBS is running.
+
+UNINSTALL
+Settings > Apps > DIALPOL > Uninstall, with the BBS shut down, or delete the
+files listed above.  Remove the menu page.
+
+SOURCES
+The source and release notes of Polarize 2.00; The Major BBS v10 module SDK
+and Developer's Guide; the GSBL Windows Programmer's Guide; ECMA-48 (ANSI);
+code page 437; Knuth and Moore, "An Analysis of Alpha-Beta Pruning" (1975).
+
+CREDITS
+Polarize (1997 to 1999): PSI - the game for Worldgroup, its ratings and
+commands.  DIALPOL: Marc (Dialsoft) - idea, requirements and testing - and
+Claude (Anthropic AI) - code, builds and tests.
