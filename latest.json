@@ -1,0 +1,14 @@
+{
+  "name": "DIALPOL",
+  "description": "Polarize: Reversi for The Major BBS v10",
+  "version": "3.0.2",
+  "tag": "DIALPOL-v3.0.2",
+  "published": "2026-12-26",
+  "setup": "https://github.com/Dialsoft/dialpol-releases/releases/download/DIALPOL-v3.0.2/DIALPOL-v3.0.2-Setup.exe",
+  "setup_size": 357794,
+  "zip": "https://github.com/Dialsoft/dialpol-releases/releases/download/DIALPOL-v3.0.2/DIALPOL-v3.0.2.zip",
+  "zip_size": 88483,
+  "release": "https://github.com/Dialsoft/dialpol-releases/releases/tag/DIALPOL-v3.0.2",
+  "notes": "https://raw.githubusercontent.com/Dialsoft/dialpol-releases/main/RELEASE_NOTES.md",
+  "install": "https://raw.githubusercontent.com/Dialsoft/dialpol-releases/main/INSTALL.TXT"
+}
